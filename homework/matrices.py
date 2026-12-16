@@ -1,16 +1,23 @@
-def mat_mult(A: list[list], B: list[list]) -> list[list]:
-    """
-    Multiplies the two provided matrices, raising an exception if the sizes are incompatible.
-    The format for the inputs and the output is the same - list of rows.
+def matrix_multiplication(A: list[list], B: list[list]):
+    if len(A) == 0 or len(B) == 0:
+        raise ValueError("Matrices require values")
 
-    Args:
-        A (list[list]): The left matrix of the multiplication.
-        B (list[list]): The right matrix of the multiplication.
+    cols_A = len(A[0])
+    rows_B = len(B)
 
-    Returns:
-        list[list]: The resulting matrix - A x B
-    """
-    raise
+    if cols_A != rows_B:
+        raise ValueError("Matrix proportions are incorrect")
+    else:
+        C = []
+        for i in range(len[A]):
+            products = []
+            C.append(products)
+            for j in range(len(B[0])):
+                total = 0
+                for k in range(cols_A):
+                    total += A[i][k] * B[k][j]
+                products.append(total)
+        return C
 
 
 # DON'T EDIT BELOW THIS LINE
