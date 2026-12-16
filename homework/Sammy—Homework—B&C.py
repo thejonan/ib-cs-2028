@@ -11,7 +11,7 @@ def evaluate_guess(digits, code):
        else:
            evaluation[i] = "Miss"
     return evaluation
-
+random_very_useful_variable = 3
 code = random.sample(range(1, 10), 4)
 
 win = False
