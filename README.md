@@ -1,6 +1,6 @@
 # Computer Science — Python Homework
 
-Submit your Python homework through **Pull Requests** to this repository. Each assignment goes in a separate branch of your own fork.
+Submit your Python homework through **Pull Requests** to this repository. Each assignment goes in a separate branch  of your name.
 
 ## Getting started (once)
 
@@ -12,16 +12,15 @@ Submit your Python homework through **Pull Requests** to this repository. Each a
 ## For each homework
 
 1. Update your fork: on GitHub, switch to your fork's `main` branch and select **Sync fork → Update branch**. In VS Code, switch to local `main` and **Pull**.
-2. Create a **new branch from `main`** (VS Code: click the branch name in the bottom-left corner → **Create new branch**). For example: `anna-petrova-homework-01`.
-3. Add your solution as described in [homework/README.md](homework/README.md).
-4. In VS Code's **Source Control**, stage your file (`+`), enter a commit message, and click **Commit**.
-5. Click **Publish Branch** (or **Push**) to upload it to your fork.
-6. Open your fork on GitHub, choose **Compare & pull request**, and create a PR with:
-   - **Base:** teacher's original repository, `main`
-   - **Compare/head:** your fork, your homework branch
+2. Add your solution as described in the corresponding file in [homework](./homework/) folder.
+3. In VS Code's **Source Control** tab, check your changes (there are the files, you've just work on), enter a commit message, click **Commit**, and then **Publish**. Technically the last command is called **Push** - it _pushes_ the changes from your local repository, to the remote one - _your_ remove one.
+4. Open your fork on GitHub, choose **Compare & pull request**, and create a PR with:
+   - **Base:** teacher's original repository, a branch with your name (e.g. `anna`, `ivan`, etc.).
+   - **Compare/head:** your fork' repository, `main` branch.
+   - Click **Create Pull Request**.
 
 **Important:** Pushing is not enough — your assignment is submitted when you create the **Pull Request**.
 
 ## After feedback
 
-To make corrections, switch back to the same homework branch, edit your file, then **Commit** and **Push**. The existing Pull Request will update automatically; do not create a second PR.
+To make corrections, edit your file, then **Commit** and **Publish** (Push). The existing Pull Request will update automatically; do not create a new one.
